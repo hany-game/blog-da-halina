@@ -1,14 +1,314 @@
-<h1>blog tech</h1>
-<p>Por:Halina</p>
-<P>Vou compartilhar conhecimentos sebre tecnologia e programacao</P>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Blog da Halina - Maquiagem e Beleza</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    
+    <!-- Menu Responsivo -->
+    <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-circle">H</div>
+                    <span>Blog da Halina</span>
+                </div>
+                <nav class="nav" id="nav">
+                    <a href="#home">Início</a>
+                    <a href="#sobre">Sobre</a>
+                    <a href="#dicas">Dicas</a>
+                    <a href="#categorias">Categorias</a>
+                    <a href="#galeria">Galeria</a>
+                    <a href="#artigos">Artigos</a>
+                    <a href="#contato">Contato</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="banner" id="home">
+        <div class="banner-content">
+            <h1>✨ Bem-vinda ao Blog da Halina</h1>
+            <p>Descubra o mundo da maquiagem e potencialize sua beleza natural</p>
+            <button class="btn btn-primary" onclick="document.getElementById('sobre').scrollIntoView({behavior: 'smooth'})">
+                Explorar
+            </button>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2>Sobre o Blog</h2>
+                    <p>Bem-vinda ao Blog da Halina! Aqui você encontrará tudo sobre maquiagem, desde dicas para iniciantes até técnicas avançadas. Nossa missão é te ajudar a explorar sua criatividade através da maquiagem e a realçar sua beleza natural.</p>
+                    <p>Com anos de experiência, compartilho conhecimentos sobre produtos, técnicas, tendências e muito mais. Independentemente do seu nível de experiência, aqui tem algo para você!</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="number">150+</span>
+                            <p>Artigos</p>
+                        </div>
+                        <div class="stat">
+                            <span class="number">5K+</span>
+                            <p>Seguidores</p>
+                        </div>
+                        <div class="stat">
+                            <span class="number">100%</span>
+                            <p>Dedicação</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="https://images.unsplash.com/photo-1487412992651-80fc53bcc635?w=600&q=80" alt="Halina">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Dicas para Iniciantes -->
+    <section class="dicas" id="dicas">
+        <div class="container">
+            <h2>Dicas para Iniciantes</h2>
+            <div class="dicas-grid">
+                <div class="dica-card">
+                    <div class="dica-icon">💄</div>
+                    <h3>Preparação da Pele</h3>
+                    <p>Comece com a pele bem hidratada e limpa. Um bom primer é fundamental para a durabilidade da maquiagem.</p>
+                </div>
+                <div class="dica-card">
+                    <div class="dica-icon">🎨</div>
+                    <h3>Escolha a Base Correta</h3>
+                    <p>A base é a base do seu look! Escolha uma que combine com seu tom de pele para um acabamento impecável.</p>
+                </div>
+                <div class="dica-card">
+                    <div class="dica-icon">✨</div>
+                    <h3>Menos é Mais</h3>
+                    <p>Comece com pouca quantidade de produtos e vá adicionando conforme necessário. Evita erros de excesso.</p>
+                </div>
+                <div class="dica-card">
+                    <div class="dica-icon">🌟</div>
+                    <h3>Invista em Pincéis</h3>
+                    <p>Bons pincéis fazem toda a diferença na aplicação. Não economize nesta ferramenta essencial.</p>
+                </div>
+                <div class="dica-card">
+                    <div class="dica-icon">💅</div>
+                    <h3>Pratique e Divirta-se</h3>
+                    <p>Maquiagem é arte! Permita-se experimentar cores e técnicas diferentes até encontrar seu estilo.</p>
+                </div>
+                <div class="dica-card">
+                    <div class="dica-icon">🧴</div>
+                    <h3>Use Fixador</h3>
+                    <p>Um spray fixador garante que sua maquiagem dure o dia inteiro. É o segredo das maquiadoras profissionais!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Categorias -->
+    <section class="categorias" id="categorias">
+        <div class="container">
+            <h2>Categorias</h2>
+            <div class="categorias-grid">
+                <div class="categoria-card">
+                    <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&q=80" alt="Dia">
+                    <div class="categoria-info">
+                        <h3>Maquiagem para o Dia</h3>
+                        <p>Looks naturais e frescos perfeitos para o dia a dia no trabalho ou faculdade.</p>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                <div class="categoria-card">
+                    <img src="https://images.unsplash.com/photo-1595777707802-c89fcf2f4477?w=600&q=80" alt="Noite">
+                    <div class="categoria-info">
+                        <h3>Maquiagem para a Noite</h3>
+                        <p>Looks glamourosos e sofisticados para festas e eventos especiais.</p>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                <div class="categoria-card">
+                    <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600&q=80" alt="Skincare">
+                    <div class="categoria-info">
+                        <h3>Skincare</h3>
+                        <p>Rotinas de cuidados com a pele para manter seu rosto radiante e saudável.</p>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+                <div class="categoria-card">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80" alt="Favoritos">
+                    <div class="categoria-info">
+                        <h3>Produtos Favoritos</h3>
+                        <p>Produtos que recomendo e que transformaram minha rotina de beleza.</p>
+                        <button class="btn btn-secondary">Saiba Mais</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="galeria" id="galeria">
+        <div class="container">
+            <h2>Galeria de Inspiração</h2>
+            <div class="galeria-grid">
+                <img src="https://images.unsplash.com/photo-1596462502278-af96fbb84c08?w=400&q=80" alt="Maquiagem 1" class="galeria-img">
+                <img src="https://images.unsplash.com/photo-1631214174585-fe5582edf00b?w=400&q=80" alt="Maquiagem 2" class="galeria-img">
+                <img src="https://images.unsplash.com/photo-1512203422653-66cdf5c4a60e?w=400&q=80" alt="Maquiagem 3" class="galeria-img">
+                <img src="https://images.unsplash.com/photo-1600080438461-a1f9b3a62be8?w=400&q=80" alt="Maquiagem 4" class="galeria-img">
+                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80" alt="Maquiagem 5" class="galeria-img">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=400&q=80" alt="Maquiagem 6" class="galeria-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Artigos -->
+    <section class="artigos" id="artigos">
+        <div class="container">
+            <h2>Últimos Artigos</h2>
+            <div class="artigos-grid">
+                <article class="artigo-card">
+                    <img src="https://images.unsplash.com/photo-1620607748939-15e43fcb624e?w=600&q=80" alt="Artigo 1">
+                    <div class="artigo-content">
+                        <span class="artigo-categoria">Tendências</span>
+                        <h3>Tendências de Maquiagem 2026</h3>
+                        <p>Descubra as principais tendências de maquiagem que vão dominar em 2026. Desde cores ousadas até técnicas inovadoras.</p>
+                        <div class="artigo-meta">
+                            <span>03 de julho de 2026</span>
+                            <a href="#" class="leia-mais">Leia Mais →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="artigo-card">
+                    <img src="https://images.unsplash.com/photo-1596462502278-af96fbb84c08?w=600&q=80" alt="Artigo 2">
+                    <div class="artigo-content">
+                        <span class="artigo-categoria">Tutorial</span>
+                        <h3>Como Fazer um Delineado Perfeito</h3>
+                        <p>Aprenda o passo a passo para fazer um delineado impecável. Dicas e truques para um olhar mais expressivo.</p>
+                        <div class="artigo-meta">
+                            <span>28 de junho de 2026</span>
+                            <a href="#" class="leia-mais">Leia Mais →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="artigo-card">
+                    <img src="https://images.unsplash.com/photo-1589957391139-5900264418c3?w=600&q=80" alt="Artigo 3">
+                    <div class="artigo-content">
+                        <span class="artigo-categoria">Skincare</span>
+                        <h3>Rotina de Cuidados com a Pele Oleosa</h3>
+                        <p>Saiba como cuidar de pele oleosa com uma rotina eficaz. Produtos recomendados e passo a passo completo.</p>
+                        <div class="artigo-meta">
+                            <span>15 de junho de 2026</span>
+                            <a href="#" class="leia-mais">Leia Mais →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p class="contato-subtitle">Tem dúvidas ou sugestões? Envie uma mensagem para mim!</p>
+            
+            <div class="contato-content">
+                <form class="contato-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Seu Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Assunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+
+                <div class="contato-info">
+                    <h3>Informações de Contato</h3>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>halina@blogtutorial.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(11) 99999-9999</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>São Paulo, SP - Brasil</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Blog da Halina</h4>
+                    <p>Seu espaço de conhecimento sobre maquiagem, beleza e cuidados com a pele.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#artigos">Artigos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-btn" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Blog da Halina. Todos os direitos reservados. Desenvolvido com 💄</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="scroll-to-top" id="scrollToTop" title="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <style></style>
+    <script src="script.js"></script>
 </body>
 </html>
